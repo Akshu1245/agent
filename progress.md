@@ -1,0 +1,2 @@
+**2025-08-24:**  
+Explored common web application vulnerabilities, focusing on SQL injection and how parameterized queries can mitigate attacks. Experimented with Python’s scikit-learn to implement a simple decision tree for classification problems. Researched MVP strategies, noting how rapid prototyping and user feedback loops are essential for effective startup development.
